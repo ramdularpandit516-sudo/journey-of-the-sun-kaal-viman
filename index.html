@@ -1,0 +1,394 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Journey of The Sun — Kaal Viman | Cinematic AI Short (Hinglish)</title>
+<meta name="description" content="Suraj… mar chuka hai? Journey of The Sun — Kaal Viman: a 3-minute Hinglish cinematic AI short film about 4.6 billion years of our Sun, a time-travel vessel, and why we are made of stardust. Insaan ya AI?">
+<meta property="og:title" content="Journey of The Sun — Kaal Viman">
+<meta property="og:description" content="4.6 billion saal ki kahani — ek Hinglish cinematic AI short. Ab tum batao… Insaan jeeta ya AI?">
+<meta property="og:image" content="thumbnail.jpg">
+<meta property="og:type" content="video.other">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='22' fill='%23ffb43c'/%3E%3Ccircle cx='32' cy='32' r='30' fill='none' stroke='%23ff8a1e' stroke-width='3'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#04060b; --bg2:#070b14; --panel:rgba(10,16,28,.72); --line:rgba(130,175,215,.16);
+    --gold:#ffb43c; --gold2:#ff8a1e; --cyan:#60d6ff; --red:#ff5a3c; --txt:#eef3fa; --dim:#9fb0c3;
+    --max:1180px;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{background:var(--bg);color:var(--txt);font-family:'Inter','Segoe UI',system-ui,-apple-system,sans-serif;line-height:1.6;overflow-x:hidden}
+  body::before{content:"";position:fixed;inset:0;pointer-events:none;z-index:0;
+    background:
+      radial-gradient(900px 500px at 78% -5%, rgba(255,138,30,.16), transparent 60%),
+      radial-gradient(700px 420px at 8% 18%, rgba(60,140,255,.10), transparent 60%),
+      radial-gradient(1000px 600px at 50% 108%, rgba(255,120,40,.08), transparent 62%);}
+  .wrap{max-width:var(--max);margin:0 auto;padding:0 22px;position:relative;z-index:1}
+  a{color:var(--cyan);text-decoration:none}
+  a:hover{text-decoration:underline}
+  .mono{font-family:'JetBrains Mono',Consolas,monospace}
+  .gold{color:var(--gold)}
+  .display{font-family:'Bebas Neue','Bahnschrift',Impact,'Arial Narrow',sans-serif;letter-spacing:.06em;font-weight:400}
+
+  /* nav */
+  nav{position:sticky;top:0;z-index:50;backdrop-filter:blur(12px);background:rgba(4,6,11,.72);border-bottom:1px solid var(--line)}
+  nav .wrap{display:flex;align-items:center;gap:18px;height:58px}
+  .brand{display:flex;align-items:center;gap:10px;font-family:'Bebas Neue','Bahnschrift',Impact,sans-serif;letter-spacing:.14em;font-size:20px;color:var(--txt);white-space:nowrap}
+  .brand i{width:10px;height:10px;border-radius:50%;background:var(--gold);box-shadow:0 0 14px var(--gold2);display:inline-block}
+  .brand em{color:var(--gold);font-style:normal}
+  .links{margin-left:auto;display:flex;gap:22px;font-size:13.5px;letter-spacing:.04em}
+  .links a{color:var(--dim)}
+  .links a:hover{color:var(--txt);text-decoration:none}
+  @media(max-width:720px){.links a:nth-child(n+3){display:none}}
+
+  /* hero */
+  header{padding:54px 0 26px}
+  .tagline{display:inline-flex;align-items:center;gap:10px;font-size:12px;letter-spacing:.22em;text-transform:uppercase;color:var(--cyan);
+    border:1px solid rgba(96,214,255,.35);background:rgba(96,214,255,.07);padding:7px 14px;border-radius:6px;font-family:'JetBrains Mono',monospace}
+  h1{font-size:clamp(52px,9.2vw,112px);line-height:.92;margin:22px 0 4px;text-shadow:0 0 40px rgba(255,140,50,.25)}
+  h1 .sub{display:block;color:var(--gold);font-size:.66em;letter-spacing:.1em;text-shadow:0 0 34px rgba(255,120,30,.55)}
+  .lede{max-width:760px;color:#c9d6e6;font-size:clamp(16px,1.9vw,19px);margin:16px 0 26px}
+  .lede b{color:#fff}
+
+  /* player */
+  .stage{position:relative;border-radius:16px;overflow:hidden;border:1px solid rgba(255,180,70,.35);
+    box-shadow:0 30px 90px rgba(0,0,0,.7), 0 0 70px rgba(255,130,40,.14);background:#000;aspect-ratio:16/9}
+  .stage video{width:100%;height:100%;display:block;background:#000;object-fit:contain}
+  .stage-note{display:flex;flex-wrap:wrap;gap:8px 22px;justify-content:space-between;align-items:center;margin-top:14px;font-size:12.5px;color:var(--dim);letter-spacing:.04em}
+  .stage-note .dot{display:inline-block;width:6px;height:6px;border-radius:50%;background:var(--gold);margin-right:7px;vertical-align:middle}
+
+  /* buttons */
+  .btns{display:flex;flex-wrap:wrap;gap:12px;margin:22px 0 8px}
+  .btn{display:inline-flex;align-items:center;gap:9px;padding:12px 20px;border-radius:10px;font-weight:600;font-size:14.5px;letter-spacing:.02em;transition:transform .15s ease, box-shadow .15s ease, background .15s}
+  .btn:hover{text-decoration:none;transform:translateY(-1px)}
+  .btn.primary{background:linear-gradient(135deg,var(--gold),var(--gold2));color:#140d04;box-shadow:0 10px 30px rgba(255,140,40,.35)}
+  .btn.ghost{border:1px solid var(--line);background:rgba(12,18,30,.6);color:var(--txt)}
+  .btn.ghost:hover{border-color:rgba(255,180,70,.5)}
+  .btn.small{padding:8px 13px;font-size:12.5px;font-weight:500;border:1px solid var(--line);background:rgba(12,18,30,.55);color:var(--dim);border-radius:8px}
+  .btn.small:hover{color:var(--txt);border-color:rgba(96,214,255,.5)}
+
+  /* sections */
+  section{padding:52px 0 10px}
+  .kicker{font-family:'JetBrains Mono',monospace;font-size:11.5px;letter-spacing:.26em;text-transform:uppercase;color:var(--gold);margin-bottom:10px}
+  h2{font-size:clamp(30px,4.4vw,48px);line-height:1;margin-bottom:14px;color:#fff}
+  .sec-intro{color:var(--dim);max-width:720px;margin-bottom:26px;font-size:15.5px}
+
+  /* hook strip */
+  .hook{margin-top:46px;border:1px solid var(--line);border-radius:16px;padding:34px 30px;position:relative;overflow:hidden;
+    background:linear-gradient(120deg, rgba(20,10,4,.85), rgba(6,10,18,.85))}
+  .hook::after{content:"?";position:absolute;right:18px;bottom:-70px;font-family:'Bebas Neue',Impact,sans-serif;font-size:300px;color:rgba(255,150,60,.08);line-height:1;pointer-events:none}
+  .hook .q{font-family:'Bebas Neue','Bahnschrift',Impact,sans-serif;letter-spacing:.05em;font-size:clamp(34px,5.4vw,66px);line-height:.98;color:#fff8ea}
+  .hook .q span{color:var(--gold)}
+  .hook p{color:#c6d2e0;margin-top:10px;max-width:680px;font-size:15px}
+
+  /* chapters */
+  .chapters{display:grid;grid-template-columns:repeat(2,1fr);gap:12px;margin-top:6px}
+  .chapter{display:flex;align-items:center;gap:16px;padding:15px 18px;border-radius:12px;border:1px solid var(--line);background:var(--panel);color:var(--txt);cursor:pointer;text-align:left;transition:border-color .15s, transform .15s, background .15s;font:inherit}
+  .chapter:hover{border-color:rgba(255,180,70,.55);background:rgba(22,18,12,.8);transform:translateY(-1px);text-decoration:none}
+  .chapter .t{font-family:'JetBrains Mono',monospace;font-size:13px;color:var(--gold);min-width:46px}
+  .chapter .n{font-family:'JetBrains Mono',monospace;font-size:11px;color:var(--cyan);letter-spacing:.14em;display:block;margin-bottom:2px}
+  .chapter .ti{font-weight:600;font-size:15.5px;line-height:1.3}
+  .chapter .d{font-size:12.5px;color:var(--dim)}
+  .chapter .play{margin-left:auto;color:var(--gold);opacity:.7;font-size:13px}
+  @media(max-width:760px){.chapters{grid-template-columns:1fr}}
+
+  /* acts */
+  .acts{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:8px}
+  .act{border:1px solid var(--line);border-radius:14px;padding:22px 20px;background:var(--panel)}
+  .act h3{font-family:'Bebas Neue','Bahnschrift',Impact,sans-serif;letter-spacing:.08em;font-size:24px;color:#fff;margin-bottom:6px}
+  .act .when{font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.16em;color:var(--gold);margin-bottom:10px}
+  .act p{font-size:14px;color:#bccad9}
+  @media(max-width:860px){.acts{grid-template-columns:1fr}}
+
+  /* science */
+  .sci{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:8px}
+  .sci .card{border:1px solid rgba(96,214,255,.22);border-radius:14px;padding:22px 20px;background:linear-gradient(160deg, rgba(8,18,30,.85), rgba(6,10,18,.7))}
+  .sci h3{font-size:16px;letter-spacing:.04em;margin-bottom:10px;color:var(--cyan);display:flex;align-items:center;gap:8px}
+  .sci h3 b{font-family:'JetBrains Mono',monospace;font-size:11px;background:rgba(96,214,255,.14);border:1px solid rgba(96,214,255,.35);padding:2px 7px;border-radius:5px;color:var(--cyan);font-weight:600}
+  .sci ul{list-style:none}
+  .sci li{padding:7px 0 7px 20px;position:relative;font-size:14px;color:#c4d2e1;border-bottom:1px dashed rgba(130,175,215,.12)}
+  .sci li:last-child{border-bottom:0}
+  .sci li::before{content:"";position:absolute;left:2px;top:15px;width:7px;height:7px;border-radius:50%;background:var(--gold)}
+  .sci.fiction .card{border-color:rgba(255,180,70,.26)}
+  .sci.fiction h3{color:var(--gold)} .sci.fiction h3 b{color:var(--gold);background:rgba(255,180,70,.12);border-color:rgba(255,180,70,.35)}
+  .sci.fiction li::before{background:var(--cyan)}
+  @media(max-width:860px){.sci{grid-template-columns:1fr}}
+
+  /* vote */
+  .vote{margin-top:8px;border:1px solid var(--line);border-radius:16px;padding:26px;background:radial-gradient(700px 300px at 15% 50%, rgba(255,140,50,.10), transparent 60%), radial-gradient(700px 300px at 85% 50%, rgba(60,170,255,.10), transparent 60%), var(--panel)}
+  .vote-grid{display:grid;grid-template-columns:1fr auto 1fr;gap:18px;align-items:center;margin-top:18px}
+  .side{border-radius:14px;padding:24px 18px;text-align:center;cursor:pointer;border:1px solid transparent;transition:transform .15s, border-color .15s, box-shadow .15s;background:rgba(6,10,18,.65)}
+  .side.human{border-color:rgba(255,180,70,.35)} .side.human:hover{border-color:var(--gold);box-shadow:0 0 40px rgba(255,150,50,.2)}
+  .side.ai{border-color:rgba(96,214,255,.35)} .side.ai:hover{border-color:var(--cyan);box-shadow:0 0 40px rgba(70,170,255,.2)}
+  .side .verdict{display:none;margin-top:8px;font-family:'JetBrains Mono',monospace;font-size:12px;letter-spacing:.1em;color:var(--gold)}
+  .side.ai .verdict{color:var(--cyan)}
+  .side.chosen{transform:translateY(-2px)} .side.chosen .verdict{display:block}
+  .side .icon{font-size:44px;line-height:1}
+  .side .name{font-family:'Bebas Neue','Bahnschrift',Impact,sans-serif;letter-spacing:.1em;font-size:44px;line-height:1;margin:8px 0 4px}
+  .side.human .name{color:#ffe2ae} .side.ai .name{color:#bfeaff}
+  .side .sub{font-size:11.5px;letter-spacing:.24em;color:var(--dim);font-family:'JetBrains Mono',monospace}
+  .vs{width:74px;height:74px;border-radius:50%;display:grid;place-items:center;font-family:'Bebas Neue',Impact,sans-serif;font-size:26px;letter-spacing:.04em;
+    background:conic-gradient(from 180deg, var(--gold) 0 50%, var(--cyan) 50% 100%);color:#fff;position:relative;box-shadow:0 0 34px rgba(255,170,80,.25)}
+  .vs span{width:62px;height:62px;border-radius:50%;background:#060a12;display:grid;place-items:center}
+  .vote .question{font-family:'Bebas Neue','Bahnschrift',Impact,sans-serif;letter-spacing:.08em;font-size:clamp(26px,3.4vw,38px);text-align:center;color:#fff;margin-top:4px}
+  .vote .note{text-align:center;color:var(--dim);font-size:13px;margin-top:10px}
+  @media(max-width:720px){.vote-grid{grid-template-columns:1fr}.vs{margin:0 auto}}
+
+  /* downloads */
+  .dl{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:8px}
+  .dl a{display:block;border:1px solid var(--line);border-radius:12px;padding:16px 18px;background:var(--panel);color:var(--txt);transition:border-color .15s, transform .15s}
+  .dl a:hover{border-color:rgba(255,180,70,.5);text-decoration:none;transform:translateY(-1px)}
+  .dl .k{font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.2em;color:var(--gold);display:block;margin-bottom:4px}
+  .dl .f{font-weight:600;font-size:14.5px;word-break:break-all}
+  .dl .m{font-size:12.5px;color:var(--dim)}
+  @media(max-width:860px){.dl{grid-template-columns:1fr 1fr}}
+  @media(max-width:540px){.dl{grid-template-columns:1fr}}
+
+  /* credits */
+  footer{margin-top:64px;border-top:1px solid var(--line);padding:38px 0 60px;color:var(--dim);font-size:13.5px}
+  .credits{display:grid;grid-template-columns:1.2fr 1fr 1fr;gap:22px;margin-bottom:26px}
+  .credits h4{font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.22em;color:var(--gold);margin-bottom:8px;text-transform:uppercase}
+  .credits p{margin-bottom:4px}
+  .credits b{color:#dbe6f2;font-weight:600}
+  .fin{display:flex;flex-wrap:wrap;gap:10px 22px;justify-content:space-between;align-items:center;padding-top:20px;border-top:1px dashed rgba(130,175,215,.16);font-size:12.5px}
+  .fin .tagx{font-family:'Bebas Neue','Bahnschrift',Impact,sans-serif;letter-spacing:.16em;font-size:18px;color:#fff}
+  .fin .tagx span{color:var(--gold)}
+  @media(max-width:860px){.credits{grid-template-columns:1fr}}
+  .toast{position:fixed;left:50%;bottom:26px;transform:translate(-50%,30px);background:#ffb43c;color:#140d04;font-weight:600;padding:10px 18px;border-radius:10px;font-size:14px;opacity:0;pointer-events:none;transition:all .3s;z-index:99}
+  .toast.on{opacity:1;transform:translate(-50%,0)}
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="wrap">
+    <a class="brand" href="#top"><i></i>JOURNEY OF THE SUN <em>· KAAL VIMAN</em></a>
+    <div class="links">
+      <a href="#film">Film</a>
+      <a href="#chapters">Chapters</a>
+      <a href="#science">Science</a>
+      <a href="#vote">Insaan vs AI</a>
+      <a href="#downloads">Downloads</a>
+    </div>
+  </div>
+</nav>
+
+<header id="top">
+  <div class="wrap">
+    <span class="tagline">Hinglish cinematic AI short · 3:08 · 4K-sourced visuals</span>
+    <h1 class="display">JOURNEY OF THE SUN<span class="sub">KAAL VIMAN</span></h1>
+    <p class="lede">Suraj… mar chuka hai? Ek <b>4.6 billion saal</b> ki kahani — ek jaalta sitara, ek time-travel spaceship, aur ek aisa twist jo sab badal deta hai. Kyunki jo sitara marta hai… wahi naye sitaron ko janm deta hai.</p>
+
+    <div class="stage" id="film">
+      <video id="player" controls preload="metadata" poster="thumbnail.jpg" playsinline>
+        <source src="journey-of-the-sun-kaal-viman.mp4" type="video/mp4">
+        <track kind="captions" srclang="hi" label="Hinglish" src="journey-of-the-sun-kaal-viman.srt">
+        Aapka browser video support nahi karta. <a href="journey-of-the-sun-kaal-viman.mp4">Video download karein (MP4)</a>.
+      </video>
+    </div>
+    <div class="stage-note">
+      <span><span class="dot"></span>1920×1080 · 24 fps · H.264 · stereo −14 LUFS</span>
+      <span>Narration: Gemini TTS (Algenib) · Visuals: NASA + AI + code · Score: original</span>
+    </div>
+
+    <div class="btns">
+      <a class="btn primary" href="journey-of-the-sun-kaal-viman.mp4" download>⬇ Download MP4</a>
+      <a class="btn ghost" href="journey-of-the-sun-kaal-viman.srt" download>Download SRT</a>
+      <a class="btn ghost" href="script-hinglish.md" target="_blank" rel="noopener">Full script</a>
+      <a class="btn ghost" href="youtube-metadata.md" target="_blank" rel="noopener">YouTube title &amp; description</a>
+    </div>
+
+    <div class="hook">
+      <div class="q">“SURAJ MAR CHUKA HAI… <span>YA SIRF EK SAWAAL?</span>”</div>
+      <p>Ye ek cinematic hook hai. Film ke andar asli science hai: hamara Sun ~4.6 billion saal purana hai, ~5 billion saal me laal danaq (red giant) banega, phir ek white dwarf — aur marte sitaron ki raakh se hi naye sitare aur hamare sharir ke atoms bane hain.</p>
+    </div>
+  </div>
+</header>
+
+<section id="chapters">
+  <div class="wrap">
+    <div class="kicker">Chapter Index</div>
+    <h2 class="display">10 CHAPTERS · 3 MINUTES</h2>
+    <p class="sec-intro">Kisi bhi chapter par click karo — video wahan se play hoga.</p>
+    <div class="chapters" id="chapterList"></div>
+  </div>
+</section>
+
+<section id="story">
+  <div class="wrap">
+    <div class="kicker">The Story</div>
+    <h2 class="display">4.6 BILLION SAAL — EK HI FILM ME</h2>
+    <div class="acts">
+      <div class="act">
+        <div class="when">ACT I · 0:00 – 1:04</div>
+        <h3>The Hook &amp; The Vessel</h3>
+        <p>Ek mara hua sooraj. Ek sawaal. Aur ek jawab jo waqt ke paar le jaata hai — <b>Kaal Viman</b>. Us safar ke end me hum pahunchte hain 4.6 billion saal pehle: na Suraj, na Earth — sirf gas, dust aur gravity ka invisible jaal.</p>
+      </div>
+      <div class="act">
+        <div class="when">ACT II · 1:04 – 2:13</div>
+        <h3>The Golden Age &amp; The Red Giant</h3>
+        <p>Usi aag se bani hamari Earth aur pehla insaan jo sochta tha — <i>“Suraj hamesha rahega.”</i> Lekin har sitara ek battery hai, aur Suraj ki aadhi khatam ho chuki hai. 5 billion saal baad wo phool jaayega, aur har samundar, nadi, aansu — bhaap ban jaayega.</p>
+      </div>
+      <div class="act">
+        <div class="when">ACT III · 2:13 – 3:08</div>
+        <h3>Stardust &amp; The New Dawn</h3>
+        <p>“Ruko.” Jo sitara marta hai, wahi naye sitaron ko janm deta hai. Aur Suraj ke andar ke atoms… wahi aaj aapke andar hain. <b>Aap, mere, hum sab — sitaron ki raakh se bane hain.</b> Phir ek nayi subah. Aur ek sawaal: Insaan jeeta… ya AI?</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="science">
+  <div class="wrap">
+    <div class="kicker">Behind the Story</div>
+    <h2 class="display">REAL SCIENCE. CINEMATIC FRAMING.</h2>
+    <p class="sec-intro">Humne kahani ke liye drama liya, lekin facts ko twist nahi kiya. Yahan wo baatein hain jo sach hain, aur jo sirf storytelling hai.</p>
+    <div class="sci">
+      <div class="card">
+        <h3><b>REAL</b> Jo asli science hai</h3>
+        <ul>
+          <li>Hamara Sun ~4.6 billion saal purana main-sequence sitara hai, jo core me hydrogen ko helium me badalta hai (4H → He, E = mc²).</li>
+          <li>~5 billion saal me core hydrogen khatam hote hi Sun ek <b>red giant</b> me phool jaayega; Earth ke samundar, nadiyaan aur paani bhaap ban jaayenge.</li>
+          <li>Uske baad core collapse hokar <b>white dwarf</b> banega — Earth ke barabar size, dheere-dheere thanda aur andhera hota hua.</li>
+          <li>Marte hue bade sitaron ki raakh se naye sitare bante hain; carbon, oxygen, iron, nitrogen, calcium — hamare sharir ke atoms sitaron me bane the.</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h3><b>FICTION</b> Jo cinematic framing hai</h3>
+        <ul>
+          <li><b>“Suraj mar chuka hai?”</b> — ye ek story hook hai, aaj ke Sun ke baare me koi claim nahi.</li>
+          <li><b>Kaal Viman</b> — ek kahani ka time-travel spaceship, asli machine nahi.</li>
+          <li>Red giant ke waqt Earth ko film me edge par dikhaya gaya hai; asli me uske bane rehne ki sambhavna bahut kam hai.</li>
+          <li>Sun supernova nahi banega (wo itna bhaari nahi hai) — film me bhi wahi dikhaya gaya hai: white dwarf.</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="vote">
+  <div class="wrap">
+    <div class="vote">
+      <div class="kicker" style="text-align:center">End Card</div>
+      <div class="question">AB TUM BATAO… INSAN JEETA… YA AI?</div>
+      <div class="vote-grid">
+        <button class="side human" data-side="insaan" type="button">
+          <div class="icon">🧑‍🚀</div>
+          <div class="name">INSAN</div>
+          <div class="sub">HUMAN</div>
+          <div class="verdict">AAPKA VOTE: INSAN 🔥</div>
+        </button>
+        <div class="vs"><span>VS</span></div>
+        <button class="side ai" data-side="ai" type="button">
+          <div class="icon">🤖</div>
+          <div class="name">AI</div>
+          <div class="sub">ARTIFICIAL INTELLIGENCE</div>
+          <div class="verdict">AAPKA VOTE: AI ⚡</div>
+        </button>
+      </div>
+      <div class="note">Apna vote upar do, aur asli baat comments me batao 👇 (Ye page local hai — vote sirf aapke browser me save hota hai.)</div>
+    </div>
+  </div>
+</section>
+
+<section id="downloads">
+  <div class="wrap">
+    <div class="kicker">Take It With You</div>
+    <h2 class="display">DOWNLOADS &amp; ASSETS</h2>
+    <div class="dl">
+      <a href="journey-of-the-sun-kaal-viman.mp4" download><span class="k">MP4 · 1080p24</span><span class="f">journey-of-the-sun-kaal-viman.mp4</span><span class="m">Full film with Hinglish narration, burned captions &amp; original score</span></a>
+      <a href="journey-of-the-sun-kaal-viman.srt" download><span class="k">SRT</span><span class="f">journey-of-the-sun-kaal-viman.srt</span><span class="m">40 cues, exact runtime timings</span></a>
+      <a href="thumbnail.jpg" download><span class="k">THUMBNAIL · 1280×720</span><span class="f">thumbnail.jpg</span><span class="m">YouTube-ready thumbnail</span></a>
+      <a href="script-hinglish.md" target="_blank" rel="noopener"><span class="k">SCRIPT · MARKDOWN</span><span class="f">script-hinglish.md</span><span class="m">Chapter-wise narration + science notes</span></a>
+      <a href="youtube-metadata.md" target="_blank" rel="noopener"><span class="k">METADATA</span><span class="f">youtube-metadata.md</span><span class="m">Titles, description, chapters, tags, pinned comment</span></a>
+      <a href="thumbnail-1920.jpg" download><span class="k">THUMBNAIL · 1920×1080</span><span class="f">thumbnail-1920.jpg</span><span class="m">High-res master of the key art</span></a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="credits">
+      <div>
+        <h4>Credits</h4>
+        <p><b>Story, direction, edit, VFX, motion graphics &amp; code:</b> Purav</p>
+        <p><b>Narration:</b> Gemini TTS — <span class="mono">gemini-2.5-flash-preview-tts</span> (voice: Algenib)</p>
+        <p><b>Original score, SFX, mix &amp; master:</b> composed &amp; synthesized in Python (NumPy) to −14 LUFS</p>
+      </div>
+      <div>
+        <h4>Visual sources</h4>
+        <p><b>NASA</b> — public-domain solar &amp; Earth imagery (SDO, Apollo/Blue Marble)</p>
+        <p><b>ESA/Hubble &amp; JWST/STScI</b> — deep-field, Carina &amp; Pillars plates</p>
+        <p><b>ESO</b> — Carina nebula (CC BY 4.0)</p>
+        <p><b>AI clip</b> — LTX-Video (portal sequence) + procedural Python/Pillow graphics</p>
+      </div>
+      <div>
+        <h4>AI disclosure</h4>
+        <p><b>Voice:</b> AI text-to-speech (Gemini TTS)</p>
+        <p><b>Visuals:</b> NASA public-domain plates, one AI-generated clip, and code-drawn motion graphics</p>
+        <p><b>Music &amp; sound:</b> original, synthesized in code — no stock music</p>
+      </div>
+    </div>
+    <div class="fin">
+      <div class="tagx">JOURNEY OF THE SUN <span>· KAAL VIMAN</span></div>
+      <div>Ek kahani jo kabhi khatam nahi hoti. · <span class="mono">© 2026</span></div>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast">Vote noted! Ab comments me bhi batao 👇</div>
+
+<script>
+(function(){
+  var chapters = [
+    {t: 0,    n: 1,  title: "The Dead Sun",        d: "Suraj mar chuka hai?"},
+    {t: 15.6, n: 2,  title: "Kaal Viman",          d: "The time-travel vessel"},
+    {t: 43.6, n: 3,  title: "Birth of a Star",     d: "4.6 billion years ago"},
+    {t: 64.0, n: 4,  title: "The Golden Age",      d: "Earth & the first human"},
+    {t: 81.8, n: 5,  title: "The Cosmic Battery",  d: "Aadhi battery khatam"},
+    {t: 93.4, n: 6,  title: "The Red Giant",       d: "Oceans turn to steam"},
+    {t: 116.2,n: 7,  title: "When Light Dies",     d: "The white dwarf question"},
+    {t: 133.9,n: 8,  title: "Stardust",            d: "Dead stars birth new stars"},
+    {t: 161.7,n: 9,  title: "A New Dawn",          d: "The story never ends"},
+    {t: 171.6,n: 10, title: "Insaan ya AI?",       d: "Human vs AI — comment karo"}
+  ];
+  function fmt(s){ s = Math.max(0, Math.floor(s)); return Math.floor(s/60) + ":" + ("0" + (s%60)).slice(-2); }
+  var list = document.getElementById("chapterList");
+  var video = document.getElementById("player");
+  chapters.forEach(function(c){
+    var b = document.createElement("button");
+    b.className = "chapter"; b.type = "button";
+    b.innerHTML = '<span class="t">' + fmt(c.t) + '</span><span><span class="n">CH ' + (c.n<10?'0':'') + c.n + '</span><span class="ti">' + c.title + '</span><span class="d"> · ' + c.d + '</span></span><span class="play">▶</span>';
+    b.addEventListener("click", function(){
+      try { video.currentTime = c.t + 0.05; } catch(e){}
+      document.getElementById("film").scrollIntoView({behavior:"smooth", block:"center"});
+      var p = video.play(); if (p && p.catch) p.catch(function(){});
+    });
+    list.appendChild(b);
+  });
+
+  var toast = document.getElementById("toast"), tt = null;
+  function showToast(msg){
+    toast.textContent = msg; toast.classList.add("on");
+    clearTimeout(tt); tt = setTimeout(function(){ toast.classList.remove("on"); }, 2600);
+  }
+  document.querySelectorAll(".side").forEach(function(el){
+    el.addEventListener("click", function(){
+      document.querySelectorAll(".side").forEach(function(o){ o.classList.remove("chosen"); });
+      el.classList.add("chosen");
+      try { localStorage.setItem("jots-vote", el.getAttribute("data-side")); } catch(e){}
+      showToast(el.getAttribute("data-side") === "insaan" ? "Insaan ko vote mila 🔥 Ab comments me bhi batao!" : "AI ko vote mila ⚡ Ab comments me bhi batao!");
+    });
+  });
+  try {
+    var prev = localStorage.getItem("jots-vote");
+    if (prev) { var el = document.querySelector('.side[data-side="' + prev + '"]'); if (el) el.classList.add("chosen"); }
+  } catch(e){}
+})();
+</script>
+</body>
+</html>
